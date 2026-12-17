@@ -1,0 +1,37 @@
+# Python 3.11 required — run: py -3.11 -m venv .venv
+# numpy must be < 2.0 — ChromaDB uses np.float_ removed in NumPy 2.0
+
+# ── Web framework ──────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# ── LLM — OpenAI for generation only (GPT) ────────────────────────────────────
+# Embeddings come from Ollama (free, local) — no OpenAI key needed for ingestion
+openai==1.30.1
+
+# ── HTTP client — used to call Ollama embedding server ────────────────────────
+httpx==0.27.0
+
+# ── Vector database — runs on local disk ──────────────────────────────────────
+numpy<2.0
+chromadb==0.5.3
+
+# ── PDF extraction ────────────────────────────────────────────────────────────
+PyMuPDF==1.24.3
+
+# ── Text chunking ─────────────────────────────────────────────────────────────
+langchain-text-splitters==0.2.0
+tiktoken==0.7.0
+
+# ── Resilience ────────────────────────────────────────────────────────────────
+tenacity==8.3.0
+
+# ── Evaluation (RAGAS) ────────────────────────────────────────────────────────
+ragas==0.1.14
+datasets==2.19.1
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.2.1
+pytest-asyncio==0.23.7
